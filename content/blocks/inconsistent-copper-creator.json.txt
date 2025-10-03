@@ -1,0 +1,20 @@
+{
+  "type": "GenericCrafter",
+  "name": "inconsistent-copper-creator",
+  "description": "Slowly generates copper from nothing. Perfect for the early game!",
+  "size": 1,
+  "hasPower": false,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 500,
+  "consumes": {},
+  "outputItem": {
+    "item": "copper",
+    "amount": 1
+  },
+  "requirements": [
+    { "item": "copper", "amount": 10 }
+  ],
+  "category": "crafting",
+  "research": "duo"
+}

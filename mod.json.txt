@@ -1,0 +1,7 @@
+{
+  "name": "Blackout",
+  "displayName": "Blackout",
+  "author": "YourName",
+  "description": "A mod adding power-hungry factories that generate resources. Even includes a map for this! This is more meant to be a challenge rather than a mod.",
+  "version": "1.0",
+}
